@@ -1,0 +1,68 @@
+# =============================================================================
+# Personal profile used to auto-fill job applications.
+# Anything left blank or missing here will trigger the "missing info" email
+# during a real application.
+# =============================================================================
+
+name:
+  first: Sindhuja
+  last: Mallappa
+  full: Sindhuja Mallappa
+
+contact:
+  email: sindhujamallappa@gmail.com
+  phone: ""                     # e.g. "+1 555 555 5555"
+  address_line1: ""
+  address_line2: ""
+  city: ""
+  state: ""
+  postal_code: ""
+  country: ""
+
+links:
+  linkedin: ""                  # e.g. https://www.linkedin.com/in/yourhandle
+  github: ""
+  portfolio: ""
+
+work_authorization:
+  authorized_to_work_us: null   # true / false / null
+  require_sponsorship: null     # true / false / null
+  visa_status: ""               # free text if relevant
+
+demographics:
+  # All optional. Leave blank to skip — the form-filler will pick "Decline to answer"
+  # when the form forces a choice.
+  gender: ""                    # e.g. "Female"
+  race_ethnicity: ""            # e.g. "Asian"
+  veteran_status: ""            # e.g. "I am not a protected veteran"
+  disability_status: ""         # e.g. "No, I do not have a disability"
+
+salary:
+  expected_min: ""              # e.g. "80000"
+  expected_max: ""
+  currency: "USD"
+
+availability:
+  notice_period_weeks: ""       # e.g. "2"
+  earliest_start_date: ""       # ISO date or free text
+
+# Per-ATS settings. Flip auto_submit to true ONLY after you have validated
+# at least 2-3 applications on that ATS manually.
+ats:
+  linkedin:
+    auto_submit: false
+  workday:
+    auto_submit: false
+  greenhouse:
+    auto_submit: false
+  lever:
+    auto_submit: false
+  generic:
+    auto_submit: false
+
+# Free-form answers for common essay-style questions. The form-filler will
+# fuzzy-match the question text against the keys below.
+essays:
+  why_company: ""
+  why_role: ""
+  cover_letter: ""

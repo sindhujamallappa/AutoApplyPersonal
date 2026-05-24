@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/chrome_profile/
+data/tailored_resumes/
+data/screenshots/
+data/state/
+data/applications.xlsx
+data/resume_master.md
+resume_master.docx
+resume_master.md
